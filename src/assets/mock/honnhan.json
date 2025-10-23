@@ -1,0 +1,4 @@
+[
+  { "MaHonNhan": 100, "MaVoChong1": 1, "MaVoChong2": 2, "NgayBatDau": "1972-09-01", "TrangThai": "DangHonNhan" },
+  { "MaHonNhan": 101, "MaVoChong1": 3, "MaVoChong2": 4, "NgayBatDau": "2005-01-01", "TrangThai": "DangHonNhan" }
+]

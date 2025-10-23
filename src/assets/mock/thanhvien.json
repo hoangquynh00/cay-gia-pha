@@ -1,0 +1,7 @@
+[
+  { "MaThanhVien": 1, "HoTen": "Nguyễn Văn A", "GioiTinh": "Nam", "NgaySinh": "1950-01-01", "NoiSinh": "Quảng Nam", "TheHe": 1, "AnhURL": "", "TrangThai": "HoatDong" },
+  { "MaThanhVien": 2, "HoTen": "Trần Thị B",   "GioiTinh": "Nữ",  "NgaySinh": "1953-02-01", "NoiSinh": "Đà Nẵng",   "TheHe": 1, "AnhURL": "", "TrangThai": "HoatDong" },
+  { "MaThanhVien": 3, "HoTen": "Nguyễn Văn C", "GioiTinh": "Nam", "NgaySinh": "1978-04-10", "NoiSinh": "Quảng Nam", "TheHe": 2, "AnhURL": "", "TrangThai": "HoatDong" },
+  { "MaThanhVien": 4, "HoTen": "Nguyễn Thị D", "GioiTinh": "Nữ",  "NgaySinh": "1980-06-12", "NoiSinh": "Quảng Nam", "TheHe": 2, "AnhURL": "", "TrangThai": "HoatDong" },
+  { "MaThanhVien": 5, "HoTen": "Bé E",         "GioiTinh": "Nam", "NgaySinh": "2010-09-01", "NoiSinh": "Đà Nẵng",   "TheHe": 3, "AnhURL": "", "TrangThai": "HoatDong" }
+]

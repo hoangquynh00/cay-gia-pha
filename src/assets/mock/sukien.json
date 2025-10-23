@@ -1,0 +1,5 @@
+[
+  { "MaSuKien": 1, "TieuDe": "Giỗ Tổ Họ", "LoaiSuKien": "Lễ giỗ", "NgayGio": "2025-11-20T08:00:00", "DiaDiem": "Nhà thờ họ Võ – Thừa Thiên Huế", "MoTa": "Lễ giỗ tổ họ hằng năm", "MaNguoiToChuc": 1 },
+  { "MaSuKien": 2, "TieuDe": "Sinh nhật: Võ Thị Lan", "LoaiSuKien": "Sinh nhật", "NgayGio": "2025-10-25T19:00:00", "DiaDiem": "Nhà riêng", "MoTa": "", "MaNguoiToChuc": 3 },
+  { "MaSuKien": 3, "TieuDe": "Kỷ niệm cưới: Ông T & Bà D", "LoaiSuKien": "Kỷ niệm", "NgayGio": "2025-11-05T10:00:00", "DiaDiem": "Nhà khách", "MoTa": "", "MaNguoiToChuc": 4 }
+]

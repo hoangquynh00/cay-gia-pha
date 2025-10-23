@@ -1,0 +1,6 @@
+[
+  { "MaChaCon": 200, "MaChaMe": 1, "MaCon": 3, "LoaiQuanHe": "ChaCon" },
+  { "MaChaCon": 201, "MaChaMe": 2, "MaCon": 3, "LoaiQuanHe": "MeCon"  },
+  { "MaChaCon": 202, "MaChaMe": 3, "MaCon": 5, "LoaiQuanHe": "ChaCon" },
+  { "MaChaCon": 203, "MaChaMe": 4, "MaCon": 5, "LoaiQuanHe": "MeCon"  }
+]

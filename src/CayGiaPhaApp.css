@@ -1,0 +1,33 @@
+main.noi-dung { padding:16px; min-height: calc(100vh - 120px); }
+
+/* Header/Footer */
+header.navbar {
+  display:flex; gap:12px; align-items:center;
+  padding:12px 16px; background:#fff; border-bottom:1px solid #e5e7eb;
+  position: sticky; top:0; z-index:10;
+}
+header.navbar .right { margin-left:auto; color:#64748b; }
+footer.chan-trang {
+  padding:12px 16px; text-align:center; color:#64748b; background:#fff; border-top:1px solid #e5e7eb;
+}
+
+/* Cây gia phả */
+.wrapper { padding: 0; }
+.panel {
+  margin-top:12px; padding:12px; background:#fff;
+  border:1px solid #e5e7eb; border-radius:12px; max-width:520px;
+}
+.thanh-tim { margin:10px 0; display:flex; gap:8px; }
+.thanh-tim input { width: 320px; }
+.khung {
+  background:#ffffff; border:1px solid #e5e7eb; border-radius:12px; overflow:hidden;
+}
+
+/* Node */
+.node { fill:#ffffff; stroke:#94a3b8; }
+.node.sel { fill:#e0f2fe; stroke:#0284c7; }
+.node.hit { stroke:#22c55e; }
+
+text.ten { font-weight:600; font-size:14px; }
+text.phu { font-size:12px; fill:#64748b; }
+text.nhe { fill:#94a3b8; }
